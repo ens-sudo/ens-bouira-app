@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "455796481967",
+    "project_id": "ens-bouira-61032",
+    "storage_bucket": "ens-bouira-61032.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455796481967:android:07e2337e3d942aaf4e995a",
+        "android_client_info": {
+          "package_name": "dz.univbouira.ens"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE4C8ruNOxK8Z_GrDwuPPVaI18ysR5N7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
