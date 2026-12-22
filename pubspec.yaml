@@ -30,17 +30,17 @@ dependencies:
   # الواجهة
   cupertino_icons: ^1.0.8
   google_fonts: ^6.2.1
-  cached_network_image: ^3.4.1
+  cached_network_image: ^3.3.1
   shimmer: ^3.0.0
   flutter_animate: ^4.5.0
   carousel_slider: ^5.0.0
   photo_view: ^0.15.0
   flutter_widget_from_html: ^0.15.2
   video_player: ^2.9.2
+
   # أدوات
   url_launcher: ^6.3.0
-  share_plus: ^7.2.2
-  package_info_plus: ^8.1.2
+  share_plus: ^7.2.1
   intl: ^0.19.0
 
 dev_dependencies:
